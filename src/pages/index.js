@@ -20,6 +20,17 @@ export default function Home() {
   const meta = (
     <>
       <title>{documentTitle}</title>
+      <meta
+        name="description"
+        content="John Ughiovhe is a Backend Software Engineer focused on TypeScript, Node.js, core banking, distributed systems and reliable backend infrastructure."
+      />
+      <meta property="og:title" content={documentTitle} />
+      <meta
+        property="og:description"
+        content="Backend Software Engineer building reliable APIs, distributed systems and backend infrastructure."
+      />
+      <meta property="og:type" content="website" />
+      <meta name="theme-color" content="#0B0F14" />
     </>
   );
 

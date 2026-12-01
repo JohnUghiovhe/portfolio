@@ -19,14 +19,14 @@ export default function HomeHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, ease: 'easeOut' }}
         >
-          <div className="hero-eyebrow"><span className="status-dot" /> BACKEND SOFTWARE ENGINEER <span className="eyebrow-divider">/</span> LAGOS, NIGERIA</div>
+          <div className="hero-eyebrow"><span className="status-dot" /> BACKEND SOFTWARE ENGINEER </div>
           <h1>
             Building reliable<br />
             <span>backend systems</span><br />
             for real-world products.
           </h1>
           <p className="hero-description">
-            {aboutParagraph} Focused on TypeScript, Node.js, distributed systems and the engineering behind dependable core banking and financial technology.
+            Focused on building distributed systems and the engineering behind dependable core banking and financial technology.
           </p>
           <div className="hero-actions">
             <a href="#projects" className="button-primary">Explore my work <span aria-hidden="true">↗</span></a>

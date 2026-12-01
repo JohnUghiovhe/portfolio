@@ -162,3 +162,13 @@ John Ughiovhe
 - GitHub: https://github.com/JohnUghiovhe
 - LinkedIn: https://www.linkedin.com/in/john-ughiovhe
 - Email: ughiovhejohn@gmail.com
+
+
+### Added
+
+- Shared light/dark theme tokens with a persistent theme preference and system-preference fallback.
+- Responsive navigation with a mobile menu and theme control.
+- Editorial two-column hero with an animated, SVG-based backend request-flow illustration.
+- Dedicated static case-study routes for Insighta Labs+, Background Job Scheduler, Qpass Backend and Retry Engine.
+- Subtle route transitions and reduced-motion support.
+- Shared theme-aware styling for the existing portfolio sections.

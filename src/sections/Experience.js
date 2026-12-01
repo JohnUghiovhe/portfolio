@@ -7,7 +7,7 @@ import LoadAnimate from '../components/animate/LoadAnimate';
 
 const EXPERIENCES = [
   {
-    role: 'Backend Engineer, Young Accelerator Program',
+    role: 'Backend Engineer, Young Talent Accelerator Program',
     company: 'Peerless SGS',
     period: 'October 2026 – Present',
     location: 'Lagos, Nigeria',
@@ -74,7 +74,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="relative w-full max-w-none px-4 py-20 sm:px-6 sm:py-28 md:py-32"
+      className="portfolio-section relative w-full max-w-none px-4 py-20 sm:px-6 sm:py-28 md:py-32"
     >
       {/* Space: ambient nebula */}
       <div className="space-nebula pointer-events-none absolute inset-0 -z-10 opacity-60" />
@@ -94,20 +94,20 @@ export default function Experience() {
             {EXPERIENCES.map(({ role, company, period, location, highlights }, i) => (
               <article
                 key={`experience-${i}`}
-                className="rounded-xl border border-gray-700/50 bg-[#0b1220]/70 p-5 backdrop-blur-sm transition hover:border-[#1a5fff]/40 hover:shadow-lg hover:shadow-[#1a5fff]/10 sm:p-6"
+                className="rounded-2xl border border-[var(--border)] bg-[var(--surface)]/80 p-5 shadow-sm backdrop-blur-sm transition hover:-translate-y-1 hover:border-[var(--accent)]/50 hover:shadow-xl sm:p-6"
               >
                 <div className="mb-3 flex flex-wrap items-start gap-x-3 gap-y-1">
                   <h3 className="font-lato text-lg font-bold text-neutral-100">
                     {role}
                   </h3>
-                  <span className="mt-0.5 shrink-0 rounded-full bg-[#1a5fff]/20 px-2.5 py-0.5 text-xs font-semibold text-[#00b4ff]">
+                  <span className="mt-0.5 shrink-0 rounded-full bg-[var(--accent)]/10 px-2.5 py-0.5 text-xs font-semibold text-[var(--accent)]">
                     {period}
                   </span>
                 </div>
 
                 {(company || location) && (
                   <div className="mb-4 flex flex-wrap items-center gap-x-2 text-sm">
-                    {company && <span className="font-semibold text-[#1a5fff]">{company}</span>}
+                    {company && <span className="font-semibold text-[var(--accent)]">{company}</span>}
                     {company && location && <span className="text-gray-600 dark:text-gray-500">·</span>}
                     {location && <span className="text-gray-400">{location}</span>}
                   </div>
@@ -115,7 +115,7 @@ export default function Experience() {
 
                 {highlights?.length > 0 && (
                   <div>
-                    <p className="mb-3 text-xs font-bold tracking-widest text-[#00b4ff]">
+                    <p className="mb-3 text-xs font-bold tracking-widest text-[var(--accent)]">
                       IMPACT HIGHLIGHTS
                     </p>
                     <ul className="flex flex-col space-y-2">
@@ -124,7 +124,7 @@ export default function Experience() {
                           key={`highlight-${i}-${j}`}
                           className="flex items-start gap-2 text-sm text-neutral-400"
                         >
-                          <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#00b4ff]" />
+                          <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
                           {point}
                         </li>
                       ))}

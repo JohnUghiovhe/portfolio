@@ -31,7 +31,7 @@ export default function Document() {
         <meta name="msapplication-TileColor" content="#da532c" />
         <meta name="theme-color" content="#0B0F14" />
       </Head>
-      <body className="relative font-roboto text-neutral-200">
+      <body className="relative text-[var(--foreground)]">
         <Main />
         <NextScript />
       </body>

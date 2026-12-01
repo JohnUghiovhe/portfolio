@@ -27,7 +27,7 @@ export default function ProjectCard({ imgSrc, title, description, repoLink, sour
             {impactPoints.filter(Boolean).map((point, index) => (
               <li
                 key={`impact-${index}`}
-                className="flex items-start gap-2 text-sm font-normal text-[var(--muted)]"
+                className="flex items-start gap-2 text-sm font-medium text-[var(--muted)]"
               >
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
                 <span>{point}</span>
@@ -45,7 +45,7 @@ export default function ProjectCard({ imgSrc, title, description, repoLink, sour
               {engineeringConcepts.map((concept, i) => (
                 <span
                   key={`concept-${i}`}
-                  className="inline-flex items-center rounded-md bg-primary-500/10 px-2 py-0.5 text-[11px] font-medium text-[var(--accent)] ring-1 ring-inset ring-primary-500/20"
+                  className="inline-flex items-center rounded-md bg-[var(--accent-soft)] px-2 py-0.5 text-[11px] font-semibold text-[var(--accent)] ring-1 ring-inset ring-[var(--border)]"
                 >
                   {concept}
                 </span>
@@ -57,14 +57,14 @@ export default function ProjectCard({ imgSrc, title, description, repoLink, sour
         {techIcons && techIcons.length > 0 && (
           <div className="mt-4 flex flex-wrap gap-5">
             {techIcons.filter(Boolean).map(({ icon }, i) => (
-              <Iconify key={`icon-${i}`} classes="text-2xl opacity-80" icon={icon} />
+              <Iconify key={`icon-${i}`} classes="text-2xl" icon={icon} />
             ))}
           </div>
         )}
 
         <div className="mt-auto pt-5">
           {slug && (
-            <Link href={`/projects/${slug}`} className="mb-4 inline-flex items-center gap-2 text-sm font-semibold text-primary-700 transition hover:gap-3 text-[var(--accent)]">
+            <Link href={`/projects/${slug}`} className="mb-4 inline-flex items-center gap-2 text-sm font-bold text-[var(--accent)] transition hover:gap-3">
               Read case study <span aria-hidden="true">↗</span>
             </Link>
           )}

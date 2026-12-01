@@ -14,7 +14,7 @@ export default function Works() {
   const [showAllProjects, setShowAllProjects] = useState(false);
 
   const activeClass =
-    'inline-flex min-w-fit items-center gap-2 rounded-t-lg border-b-2 border-primary-700 p-3 text-sm text-primary-700 group sm:gap-3 sm:p-4 sm:text-base dark:text-primary-300 dark:border-primary-300';
+    'inline-flex min-w-fit items-center gap-2 rounded-t-lg border-b-2 border-[var(--accent)] p-3 text-sm font-bold text-[var(--accent)] group sm:gap-3 sm:p-4 sm:text-base';
 
   const handleOnClick = (_value) => {
     setCurrentTab(_value);
@@ -40,7 +40,7 @@ export default function Works() {
         {/* Neon ambient glow */}
         <div className="neon-section-ambient pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(123,0,255,0.07),transparent_55%)]" />
         <HeadingAnimate>
-          <h2 className="mb-10 text-center font-lato text-2xl font-bold text-primary-700 sm:text-3xl dark:text-primary-300 md:text-4xl">
+          <h2 className="mb-10 text-center font-lato text-2xl font-bold text-[var(--accent)] sm:text-3xl md:text-4xl">
             Projects
           </h2>
         </HeadingAnimate>
@@ -49,7 +49,7 @@ export default function Works() {
           <div className="flex w-full flex-col items-center">
             <ul
               id="works-tab"
-              className="-mb-px flex w-full flex-wrap items-center justify-center gap-x-1 border-b border-gray-200 font-medium sm:gap-x-2 dark:border-gray-700"
+              className="-mb-px flex w-full flex-wrap items-center justify-center gap-x-1 border-b border-[var(--border)] font-semibold sm:gap-x-2"
             >
               {TABS.map((tab, i) => (
                 <li
@@ -58,7 +58,7 @@ export default function Works() {
                   className={
                     currentTab === tab.value
                       ? activeClass
-                      : 'group inline-flex min-w-fit cursor-pointer items-center gap-2 rounded-t-lg border-b-2 border-transparent p-3 text-sm text-gray-500 transition hover:border-gray-300 hover:text-primary-700 sm:gap-3 sm:p-4 sm:text-base dark:text-gray-400'
+                      : 'group inline-flex min-w-fit cursor-pointer items-center gap-2 rounded-t-lg border-b-2 border-transparent p-3 text-sm font-semibold text-[var(--muted)] transition hover:border-[var(--border)] hover:text-[var(--accent)] sm:gap-3 sm:p-4 sm:text-base'
                   }
                 >
                   <Iconify icon={tab.icon} />

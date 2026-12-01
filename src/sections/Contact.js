@@ -55,7 +55,7 @@ export default function Contact() {
       {/* Neon ambient glow */}
       <div className="neon-section-ambient pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(255,107,0,0.07),transparent_55%)]" />
       <HeadingAnimate>
-        <h2 className="mb-12 text-center font-lato text-2xl font-semibold text-primary-700 sm:text-3xl dark:text-primary-300 md:text-4xl">
+        <h2 className="mb-12 text-center font-lato text-2xl font-bold text-[var(--accent)] sm:text-3xl md:text-4xl">
           Get In Touch
         </h2>
       </HeadingAnimate>
@@ -63,11 +63,11 @@ export default function Contact() {
       <LoadAnimate amount={0}>
         <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-2 lg:max-w-4xl">
           {/* Left Column - Contact Info */}
-          <div className="rounded-lg border border-gray-200 bg-gray-50/50 p-5 sm:p-8 dark:border-gray-700 dark:bg-[#132f4c]/50">
-            <h3 className="mb-3 font-lato text-xl font-semibold text-gray-900 sm:text-2xl dark:text-white">
+          <div className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-8">
+            <h3 className="mb-3 font-lato text-xl font-bold text-[var(--foreground)] sm:text-2xl">
               Let's Connect
             </h3>
-            <p className="mb-8 text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+            <p className="mb-8 text-sm font-medium leading-relaxed text-[var(--foreground)]">
               I’m currently open to backend or full-stack engineering opportunities where I can contribute to building scalable applications and reliable systems. If you have a project idea, collaboration, or opportunity in mind, feel free to reach out.
             </p>
 
@@ -75,19 +75,19 @@ export default function Contact() {
             <div className="space-y-6">
               {/* Email */}
               <div className="flex items-start space-x-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary-700/10 dark:bg-primary-500/20">
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[var(--accent-soft)]">
                   <Iconify
-                    classes="text-xl text-primary-700 dark:text-primary-300"
+                    classes="text-xl text-[var(--accent)]"
                     icon="clarity:email-solid"
                   />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-gray-600 dark:text-gray-400">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
                     Email
                   </p>
                   <a
                     href={`mailto:${contactEmail}`}
-                    className="text-sm font-medium text-gray-900 hover:text-primary-700 dark:text-gray-100 dark:hover:text-primary-300"
+                    className="text-sm font-semibold text-[var(--foreground)] hover:text-[var(--accent)]"
                   >
                     {contactEmail}
                   </a>
@@ -96,17 +96,17 @@ export default function Contact() {
 
               {/* Location */}
               <div className="flex items-start space-x-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary-700/10 dark:bg-primary-500/20">
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[var(--accent-soft)]">
                   <Iconify
-                    classes="text-xl text-primary-700 dark:text-primary-300"
+                    classes="text-xl text-[var(--accent)]"
                     icon="bytesize:location"
                   />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-gray-600 dark:text-gray-400">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
                     Location
                   </p>
-                  <p className="text-sm font-medium text-gray-900 dark:text-gray-100">
+                  <p className="text-sm font-semibold text-[var(--foreground)]">
                     Lagos, Nigeria
                   </p>
                 </div>
@@ -114,8 +114,8 @@ export default function Contact() {
             </div>
 
             {/* Social Links */}
-            <div className="mt-8 border-t border-gray-200 pt-8 dark:border-gray-700">
-              <p className="mb-4 text-xs font-semibold uppercase tracking-wider text-gray-600 dark:text-gray-400">
+            <div className="mt-8 border-t border-[var(--border)] pt-8">
+              <p className="mb-4 text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
                 Follow me
               </p>
               <div className="flex space-x-4">
@@ -125,7 +125,7 @@ export default function Contact() {
                     href={link}
                     rel="noreferrer"
                     target="_blank"
-                    className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-700/10 text-primary-700 transition hover:bg-primary-700 hover:text-white dark:bg-primary-500/20 dark:text-primary-300 dark:hover:bg-primary-400 dark:hover:text-white"
+                    className="flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--accent-soft)] text-[var(--accent)] transition hover:bg-[var(--accent)] hover:text-[var(--page)]"
                   >
                     <Iconify classes="text-lg" icon={icon} />
                   </a>
@@ -135,12 +135,12 @@ export default function Contact() {
           </div>
 
           {/* Right Column - Form */}
-          <div className="rounded-lg border border-gray-200 bg-gray-50/50 p-5 sm:p-8 dark:border-gray-700 dark:bg-[#132f4c]/50">
+          <div className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-8">
             <form ref={formRef} onSubmit={sendEmail} className="space-y-6">
               {/* Name and Email Row */}
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="name" className="mb-2 block text-xs font-semibold uppercase tracking-wider text-gray-600 dark:text-gray-400">
+                  <label htmlFor="name" className="mb-2 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
                     Your Name
                   </label>
                   <input
@@ -149,11 +149,11 @@ export default function Contact() {
                     required
                     placeholder="John Doe"
                     name="user_name"
-                    className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-900 transition placeholder-gray-500 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-[#0a1929] dark:text-white dark:placeholder-gray-500 dark:focus:border-primary-400 dark:focus:ring-primary-400"
+                    className="w-full rounded-lg border border-[var(--border)] bg-white px-4 py-3 text-sm font-medium text-[var(--foreground)] transition placeholder:text-[var(--subtle)] focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)] dark:bg-[#0a1929]"
                   />
                 </div>
                 <div>
-                  <label htmlFor="email" className="mb-2 block text-xs font-semibold uppercase tracking-wider text-gray-600 dark:text-gray-400">
+                  <label htmlFor="email" className="mb-2 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
                     Your Email
                   </label>
                   <input
@@ -162,14 +162,14 @@ export default function Contact() {
                     required
                     placeholder="john@example.com"
                     name="user_email"
-                    className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-900 transition placeholder-gray-500 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-[#0a1929] dark:text-white dark:placeholder-gray-500 dark:focus:border-primary-400 dark:focus:ring-primary-400"
+                    className="w-full rounded-lg border border-[var(--border)] bg-white px-4 py-3 text-sm font-medium text-[var(--foreground)] transition placeholder:text-[var(--subtle)] focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)] dark:bg-[#0a1929]"
                   />
                 </div>
               </div>
 
               {/* Message */}
               <div>
-                <label htmlFor="message" className="mb-2 block text-xs font-semibold uppercase tracking-wider text-gray-600 dark:text-gray-400">
+                <label htmlFor="message" className="mb-2 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
                   Your Message
                 </label>
                 <textarea
@@ -178,7 +178,7 @@ export default function Contact() {
                   required
                   placeholder="Tell me about your project or just say hello..."
                   rows="5"
-                  className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-900 transition placeholder-gray-500 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-[#0a1929] dark:text-white dark:placeholder-gray-500 dark:focus:border-primary-400 dark:focus:ring-primary-400"
+                  className="w-full rounded-lg border border-[var(--border)] bg-white px-4 py-3 text-sm font-medium text-[var(--foreground)] transition placeholder:text-[var(--subtle)] focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)] dark:bg-[#0a1929]"
                   defaultValue={''}
                 />
               </div>
@@ -199,7 +199,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={isSending}
-                className="w-full cursor-pointer rounded-lg bg-primary-600 px-6 py-3 font-semibold text-white shadow-md shadow-primary-800/30 transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary-700 hover:shadow-lg hover:shadow-primary-700/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a1929] active:translate-y-0 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none disabled:hover:translate-y-0 disabled:hover:bg-primary-600 dark:bg-primary-500 dark:hover:bg-primary-600"
+                className="w-full cursor-pointer rounded-lg bg-[var(--accent)] px-6 py-3 font-bold text-[var(--page)] shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:opacity-90 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--page)] active:translate-y-0 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none disabled:hover:translate-y-0"
               >
                 {isSending ? 'Sending...' : 'Send Message'}
               </button>

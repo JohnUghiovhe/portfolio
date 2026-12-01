@@ -18,7 +18,7 @@ export default function About() {
 
             <div className="container mx-auto max-w-6xl">
                 <HeadingAnimate>
-                    <h2 className="mb-12 text-center font-lato text-3xl font-semibold text-primary-700 dark:text-primary-300 sm:text-4xl">
+                    <h2 className="mb-12 text-center font-lato text-3xl font-bold text-[var(--accent)] sm:text-4xl">
                         About Me
                     </h2>
                 </HeadingAnimate>
@@ -26,11 +26,11 @@ export default function About() {
                 <LoadAnimate amount={0}>
                     <div className="mx-auto max-w-4xl">
                         {/* Main About Content */}
-                        <div className="rounded-lg border border-gray-700/50 bg-[#0b1220]/60 p-5 backdrop-blur-md sm:p-8 dark:border-gray-600/50 md:p-12">
+                        <div className="rounded-lg border border-[var(--border)] bg-[#0b1220]/60 p-5 backdrop-blur-md sm:p-8 md:p-12">
                             {/* Header with visual effect */}
                             <div className="relative mb-8">
                                 <div className="absolute -left-4 top-0 h-1 w-1 rounded-full bg-[#1a5fff] shadow-lg shadow-[#1a5fff]/50" />
-                                <h3 className="text-xl font-bold text-neutral-100 md:text-2xl">
+                                <h3 className="text-xl font-bold text-[var(--foreground)] md:text-2xl">
                                     Building Reliable Backend Systems
                                 </h3>
                             </div>
@@ -38,7 +38,7 @@ export default function About() {
                             {/* About text */}
 
                             <div className="space-y-6">
-                                <p className="leading-relaxed text-neutral-300">
+                                <p className="font-medium leading-relaxed text-[var(--foreground)]">
                                     I'm John Ughiovhe, a Backend Software Engineer focused on building
                                     reliable APIs, backend services, and distributed systems that solve
                                     real-world problems. I work primarily with TypeScript, Node.js,
@@ -47,7 +47,7 @@ export default function About() {
                                     architecture.
                                 </p>
 
-                                <p className="leading-relaxed text-neutral-300">
+                                <p className="font-medium leading-relaxed text-[var(--foreground)]">
                                     My engineering work spans authentication and authorization, API
                                     architecture, workflow orchestration, background processing,
                                     transactional systems, caching, distributed locking, real-time
@@ -56,7 +56,7 @@ export default function About() {
                                     designing how the system behaves as it grows.
                                 </p>
 
-                                <p className="leading-relaxed text-neutral-300">
+                                <p className="font-medium leading-relaxed text-[var(--foreground)]">
                                     I've contributed to engineering teams and products including SEIL,
                                     Distill AI, and Qpass, while independently building systems such as
                                     Insighta Labs+ and a distributed Background Job Scheduler. These
@@ -65,7 +65,7 @@ export default function About() {
                                     retries, distributed coordination, and operational visibility.
                                 </p>
 
-                                <p className="leading-relaxed text-neutral-300">
+                                <p className="font-medium leading-relaxed text-[var(--foreground)]">
                                     I also hold a Backend Engineering Diploma from AltSchool Africa,
                                     where I graduated as Best Learner, and completed TechCrush's Backend
                                     Engineering Cohort 7. I've since expanded my engineering toolkit into
@@ -74,14 +74,14 @@ export default function About() {
                                     deployed, operated, and maintained in production.
                                 </p>
 
-                                <p className="leading-relaxed text-neutral-300">
+                                <p className="font-medium leading-relaxed text-[var(--foreground)]">
                                     My background in customer operations continues to influence how I
                                     approach engineering. It taught me to look beyond the technical
                                     implementation and consider the users, business processes, and
                                     operational realities behind the software being built.
                                 </p>
 
-                                <p className="leading-relaxed text-neutral-300">
+                                <p className="font-medium leading-relaxed text-[var(--foreground)]">
                                     I'm particularly interested in backend engineering, distributed
                                     systems, cloud infrastructure, platform engineering, and the
                                     intersection of AI with reliable production systems. I enjoy
@@ -91,13 +91,13 @@ export default function About() {
                             </div>
 
                             <div className="mt-10 grid gap-4 sm:grid-cols-2 sm:gap-6">
-                                <div className="rounded-lg bg-[#1a2f5a]/40 p-4">
-                                    <p className="text-sm font-semibold text-[#1a5fff]">Projects</p>
-                                    <p className="mt-2 text-lg font-bold text-neutral-100">10+</p>
+                                <div className="rounded-lg bg-[var(--surface-raised)] p-4">
+                                    <p className="text-sm font-bold text-[var(--accent)]">Projects</p>
+                                    <p className="mt-2 text-lg font-bold text-[var(--foreground)]">10+</p>
                                 </div>
-                                <div className="rounded-lg bg-[#1a2f5a]/40 p-4">
-                                    <p className="text-sm font-semibold text-[#00b4ff]">Focus</p>
-                                    <p className="mt-2 text-base font-bold text-neutral-100 sm:text-lg">
+                                <div className="rounded-lg bg-[var(--surface-raised)] p-4">
+                                    <p className="text-sm font-bold text-[var(--accent)]">Focus</p>
+                                    <p className="mt-2 text-base font-bold text-[var(--foreground)] sm:text-lg">
                                         Backend Engineering • Distributed Systems • Cloud Infrastructure • AI Systems
                                     </p>
                                 </div>

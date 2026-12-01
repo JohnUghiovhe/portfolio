@@ -407,8 +407,8 @@ span {
   --surface: #ffffff;
   --surface-raised: #edf2f4;
   --foreground: #17232c;
-  --muted: #566575;
-  --subtle: #71808d;
+  --muted: #3f4b57;
+  --subtle: #596673;
   --border: #dce4e9;
   --accent: #128b66;
   --accent-soft: rgba(18, 139, 102, 0.1);
@@ -423,8 +423,8 @@ html.dark {
   --surface: #121922;
   --surface-raised: #19232e;
   --foreground: #e5edf2;
-  --muted: #9aaab8;
-  --subtle: #758694;
+  --muted: #bcc9d4;
+  --subtle: #91a2b0;
   --border: #293744;
   --accent: #65e6b4;
   --accent-soft: rgba(101, 230, 180, 0.1);
@@ -498,9 +498,9 @@ body {
 }
 
 .site-nav-links a {
-  color: var(--muted);
+  color: var(--foreground);
   font-size: 0.88rem;
-  font-weight: 550;
+  font-weight: 600;
   text-decoration: none;
   transition: color 160ms ease;
 }
@@ -862,21 +862,8 @@ html:not(.dark) .portfolio-section {
   background-image: none !important;
 }
 
-html:not(.dark) .portfolio-section .text-neutral-100,
-html:not(.dark) .portfolio-section .text-neutral-200,
-html:not(.dark) .portfolio-section .text-neutral-300,
-html:not(.dark) .portfolio-section .text-neutral-400,
-html:not(.dark) .portfolio-section .text-gray-100,
-html:not(.dark) .portfolio-section .text-gray-200,
-html:not(.dark) .portfolio-section .text-gray-300,
-html:not(.dark) .portfolio-section .text-gray-400 {
-  color: var(--muted) !important;
-}
-
-html:not(.dark) .portfolio-section h2,
-html:not(.dark) .portfolio-section h3 {
-  color: var(--foreground);
-}
+/* Text in sections uses theme tokens directly so it stays solid and readable
+   in both modes, including on cards with their own surface colour. */
 
 html:not(.dark) .portfolio-section article,
 html:not(.dark) .portfolio-section form,
@@ -894,10 +881,6 @@ html:not(.dark) .star-field-mid,
 html:not(.dark) .star-field-near,
 html:not(.dark) .neon-section-ambient {
   opacity: 0.035 !important;
-}
-
-html:not(.dark) .portfolio-section .text-primary-700 {
-  color: var(--accent) !important;
 }
 
 .case-study-page {

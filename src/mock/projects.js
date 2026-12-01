@@ -32,6 +32,7 @@ export const PROJECTS = [
   {
     imgSrc: 'https://res.cloudinary.com/djd7bdpdm/image/upload/v1777813377/Insighta_Labs_Web_fxcglg.png',
     title: 'Insighta Labs+',
+    slug: 'insighta-labs',
     techIcons: [
       getSkillByLabel(FRONTEND_SKILLS, 'Typescript'),
       getSkillByLabel(FRONTEND_SKILLS, 'Next.js'),
@@ -59,6 +60,7 @@ export const PROJECTS = [
   {
     imgSrc: 'https://res.cloudinary.com/djd7bdpdm/image/upload/v1781512109/background-job-scheduler_lgzwtj.png',
     title: 'Background job Scheduler',
+    slug: 'background-job-scheduler',
     techIcons: [
       getSkillByLabel(BACKEND_SKILLS, 'Node.js'),
       getSkillByLabel(BACKEND_SKILLS, 'NestJS (Node.js Framework)'),
@@ -87,6 +89,7 @@ export const PROJECTS = [
   {
   imgSrc: 'https://res.cloudinary.com/djd7bdpdm/image/upload/v1786828207/Qpass_vk2ovo.png',
   title: 'Qpass-Backend',
+  slug: 'qpass-backend',
   techIcons: [
     getSkillByLabel(BACKEND_SKILLS, 'Node.js'),
     getSkillByLabel(BACKEND_SKILLS, 'Express (Node.js Framework)'),
@@ -118,6 +121,7 @@ export const PROJECTS = [
 {
     imgSrc: 'https://res.cloudinary.com/djd7bdpdm/image/upload/v1780355490/request-detail_xftryp.png',
     title: 'Retry Engine - A Node.js Library for Reliable API Request Retrying',
+    slug: 'retry-engine',
     techIcons: [
       getSkillByLabel(FRONTEND_SKILLS, 'Typescript'),
       getSkillByLabel(BACKEND_SKILLS, 'Node.js'),

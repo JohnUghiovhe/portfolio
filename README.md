@@ -154,6 +154,8 @@ After the cleanup and navigation updates:
   - `#about` -> `id="about"`
   - `#skills` -> `id="skills"`
   - `#projects` -> `id="projects"`
+  - `#experience` -> `id="experience"`
+  - `#education` -> `id="education"`
   - `#contact` -> `id="contact"`
 
 ## Author

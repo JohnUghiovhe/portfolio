@@ -84,7 +84,7 @@ export default function Experience() {
 
       <div className="container mx-auto max-w-6xl px-4 sm:px-6">
         <HeadingAnimate>
-          <h2 className="mb-12 text-center font-lato text-2xl font-semibold text-primary-700 sm:text-3xl sm:mb-16 dark:text-primary-300 md:text-4xl">
+          <h2 className="mb-12 text-center font-lato text-2xl font-bold text-[var(--accent)] sm:text-3xl sm:mb-16 md:text-4xl">
             Experience
           </h2>
         </HeadingAnimate>
@@ -97,7 +97,7 @@ export default function Experience() {
                 className="rounded-2xl border border-[var(--border)] bg-[var(--surface)]/80 p-5 shadow-sm backdrop-blur-sm transition hover:-translate-y-1 hover:border-[var(--accent)]/50 hover:shadow-xl sm:p-6"
               >
                 <div className="mb-3 flex flex-wrap items-start gap-x-3 gap-y-1">
-                  <h3 className="font-lato text-lg font-bold text-neutral-100">
+                  <h3 className="font-lato text-lg font-bold text-[var(--foreground)]">
                     {role}
                   </h3>
                   <span className="mt-0.5 shrink-0 rounded-full bg-[var(--accent)]/10 px-2.5 py-0.5 text-xs font-semibold text-[var(--accent)]">
@@ -108,8 +108,8 @@ export default function Experience() {
                 {(company || location) && (
                   <div className="mb-4 flex flex-wrap items-center gap-x-2 text-sm">
                     {company && <span className="font-semibold text-[var(--accent)]">{company}</span>}
-                    {company && location && <span className="text-gray-600 dark:text-gray-500">·</span>}
-                    {location && <span className="text-gray-400">{location}</span>}
+                    {company && location && <span className="text-[var(--subtle)]">·</span>}
+                    {location && <span className="font-medium text-[var(--muted)]">{location}</span>}
                   </div>
                 )}
 
@@ -122,7 +122,7 @@ export default function Experience() {
                       {highlights.map((point, j) => (
                         <li
                           key={`highlight-${i}-${j}`}
-                          className="flex items-start gap-2 text-sm text-neutral-400"
+                          className="flex items-start gap-2 text-sm font-medium text-[var(--muted)]"
                         >
                           <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
                           {point}

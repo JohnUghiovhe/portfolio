@@ -21,18 +21,18 @@ export default function Footer() {
               className="group inline-flex flex-col items-center space-y-2 transition-transform hover:scale-105"
               aria-label={label}
             >
-              <div className="inline-flex items-center rounded-full border border-primary-700 p-3 text-center text-sm font-medium text-primary-700 transition hover:bg-primary-600 hover:text-neutral-50 focus:outline-none focus:ring-2 focus:ring-primary-600 dark:border-primary-500 dark:text-primary-300 dark:hover:bg-primary-400 dark:hover:text-neutral-50 dark:focus:ring-primary-800">
+              <div className="inline-flex items-center rounded-full border border-[var(--accent)] p-3 text-center text-sm font-semibold text-[var(--accent)] transition hover:bg-[var(--accent)] hover:text-[var(--page)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]">
                 <Iconify classes="text-xl" icon={icon} />
               </div>
-              <span className="text-xs text-gray-600 dark:text-gray-400">{label}</span>
+              <span className="text-xs font-semibold text-[var(--muted)]">{label}</span>
             </a>
           ))}
         </div>
 
         {/* Copyright */}
-        <div className="border-t border-gray-200 pt-6 text-center dark:border-gray-700">
-          <p className="text-sm text-gray-600 dark:text-gray-400">
-            © {currentYear} <span className="font-semibold text-primary-700 dark:text-primary-300">John Ughiovhe</span>. All rights reserved.
+        <div className="border-t border-[var(--border)] pt-6 text-center">
+          <p className="text-sm font-medium text-[var(--muted)]">
+            © {currentYear} <span className="font-bold text-[var(--accent)]">John Ughiovhe</span>. All rights reserved.
           </p>
         </div>
       </div>

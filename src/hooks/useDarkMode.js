@@ -1,34 +1,25 @@
 import { useEffect, useState } from 'react';
 
-// ----------------------------------------------------------------------
+const STORAGE_KEY = 'theme-mode';
 
 export default function useDarkMode() {
   const [darkModeEnabled, setDarkModeEnabled] = useState(true);
 
   useEffect(() => {
-    if (window.localStorage.getItem('theme-mode') === 'light') {
-      document.documentElement.classList.remove('dark');
-      setDarkModeEnabled(false);
-    } else {
-      document.documentElement.classList.add('dark');
-      setDarkModeEnabled(true);
-    }
+    const storedTheme = window.localStorage.getItem(STORAGE_KEY);
+    const prefersDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches;
+    const shouldUseDark = storedTheme ? storedTheme === 'dark' : prefersDark ?? true;
+
+    document.documentElement.classList.toggle('dark', shouldUseDark);
+    setDarkModeEnabled(shouldUseDark);
   }, []);
 
   const toggleMode = () => {
-    if (darkModeEnabled) {
-      setDarkModeEnabled(false);
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('theme-mode', 'light');
-    } else {
-      setDarkModeEnabled(true);
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('theme-mode', 'dark');
-    }
+    const nextIsDark = !darkModeEnabled;
+    document.documentElement.classList.toggle('dark', nextIsDark);
+    window.localStorage.setItem(STORAGE_KEY, nextIsDark ? 'dark' : 'light');
+    setDarkModeEnabled(nextIsDark);
   };
 
-  return {
-    darkModeEnabled,
-    toggleMode,
-  };
+  return { darkModeEnabled, toggleMode };
 }

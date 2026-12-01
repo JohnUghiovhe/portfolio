@@ -51,7 +51,7 @@ export default function Contact() {
     }
   };
   return (
-    <section id="contact" className="relative mx-auto mt-12 w-full max-w-6xl px-4 py-12 sm:px-6">
+    <section id="contact" className="portfolio-section relative mx-auto mt-12 w-full max-w-6xl px-4 py-12 sm:px-6">
       {/* Neon ambient glow */}
       <div className="neon-section-ambient pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(255,107,0,0.07),transparent_55%)]" />
       <HeadingAnimate>

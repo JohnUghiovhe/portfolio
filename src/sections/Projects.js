@@ -35,7 +35,7 @@ export default function Works() {
     <>
       <section
         id="projects"
-        className="relative mx-auto mt-16 w-full max-w-6xl space-y-10 px-4 pb-16 sm:px-6"
+        className="portfolio-section relative mx-auto mt-16 w-full max-w-6xl space-y-10 px-4 pb-16 sm:px-6"
       >
         {/* Neon ambient glow */}
         <div className="neon-section-ambient pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(123,0,255,0.07),transparent_55%)]" />
@@ -76,7 +76,7 @@ export default function Works() {
             {filteredProjects.length > 4 && (
               <button
                 type="button"
-                className="mt-10 inline-flex items-center gap-2 rounded-full border border-[#1a5fff]/30 bg-[#0b1220]/80 px-5 py-3 text-sm font-semibold text-[#d5deee] transition hover:border-[#1a5fff]/60 hover:text-white hover:shadow-lg hover:shadow-[#1a5fff]/10"
+                className="mt-10 inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)] px-5 py-3 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] hover:shadow-lg"
                 onClick={() => setShowAllProjects((previousState) => !previousState)}
               >
                 {showAllProjects ? 'Show fewer projects' : 'Show all projects'}

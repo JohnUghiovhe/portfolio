@@ -9,7 +9,7 @@ export default function About() {
     return (
         <section
             id="about"
-            className="relative w-full max-w-none bg-linear-to-b from-[#0b1220] via-[#0d0515] to-[#0b1220] px-4 py-20 sm:px-6 sm:py-28 md:py-32"
+            className="portfolio-section relative w-full max-w-none px-4 py-20 sm:px-6 sm:py-28 md:py-32"
         >
             {/* Space: subtle nebula backdrop */}
             <div className="space-nebula pointer-events-none absolute inset-0 -z-10" />

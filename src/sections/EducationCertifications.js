@@ -9,7 +9,7 @@ export default function EducationCertifications() {
   return (
     <section
       id="education"
-      className="relative mx-auto mt-12 w-full max-w-6xl px-4 py-12 sm:px-6"
+      className="portfolio-section relative mx-auto mt-12 w-full max-w-6xl px-4 py-12 sm:px-6"
     >
       <div className="neon-section-ambient pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(26,95,255,0.08),transparent_55%)]" />
 

@@ -13,7 +13,7 @@ export default function Skills() {
   const activeGroup = SKILL_GROUPS.find((group) => group.id === activeGroupId) || SKILL_GROUPS[0];
 
   return (
-    <section id="skills" className="relative mx-auto mt-16 w-full max-w-6xl px-4 pb-16 text-center sm:px-6 sm:mt-10">
+    <section id="skills" className="portfolio-section relative mx-auto mt-16 w-full max-w-6xl px-4 pb-16 text-center sm:px-6 sm:mt-10">
       {/* Neon ambient glow */}
       <div className="neon-section-ambient pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(0,245,255,0.07),transparent_60%)]" />
 

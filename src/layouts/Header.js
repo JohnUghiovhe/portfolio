@@ -47,7 +47,7 @@ export default function Header() {
           screens instead of being hidden behind a menu toggle.
         */}
         <motion.div
-          className="order-last flex w-full min-w-0 justify-center md:order-none md:w-auto md:flex-1"
+          className="order-last flex w-full min-w-0 justify-center md:order-0 md:w-auto md:flex-1"
           initial={{ opacity: 0, scale: 0.98, x: 24 }}
           animate={{ opacity: 1, scale: 1, x: 0 }}
           transition={{ duration: 0.45, delay: 0.05 }}

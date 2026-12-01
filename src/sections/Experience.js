@@ -11,6 +11,12 @@ const EXPERIENCES = [
     company: 'Peerless SGS',
     period: 'October 2026 – Present',
     location: 'Lagos, Nigeria',
+    highlights: [
+      'Contributed to backend engineering initiatives within a core banking environment, gaining hands-on exposure to microservices, API integrations, and enterprise software systems.',
+      'Executed Node.js 24 runtime migration across 13 backend repositories, updating runtime configurations, dependencies, Dockerfiles, and CI/CD pipelines while validating builds and available automated tests.',
+      'Tested and validated Customer Management Service APIs, examining endpoint behaviour, request/response handling, and integration workflows to identify and document potential issues.',
+      'Reviewed and documented Notification Service architecture, tracing HTTP and messaging-based delivery workflows across customer-specific email and SMS notification channels.'
+    ],
   },
 
   {

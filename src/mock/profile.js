@@ -32,9 +32,9 @@ export const FOOTER_SOCIAL_LINKS = [
   },
 ];
 
-export const HERO_TITLES = ['Backend Software Engineer', 'Building Reliable Distributed Systems that Scale'];
+export const HERO_TITLES = ['Backend Software Engineer', 'Building Reliable Distributed Systems'];
 export const aboutParagraph =
-  'I build reliable backend systems with TypeScript and Node.js, designing APIs, distributed workflows, and cloud-ready infrastructure that power maintainable, production-focused software.';
+  'I engineer reliable backend systems for real-world products.';
 
 export const contactEmail = 'ughiovhejohn@gmail.com';
 
